@@ -1,6 +1,6 @@
 import streamlit as st
 import requests
-from google import genai
+from streamlit google import genai
 from google.genai import types
 from google.genai.errors import APIError
 import time
